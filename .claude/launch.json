@@ -1,0 +1,16 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dev",
+      "runtimeExecutable": "yarn",
+      "runtimeArgs": ["start"],
+      "env": {
+        "NODE_OPTIONS": "--openssl-legacy-provider",
+        "BROWSER": "none",
+        "PORT": "3000"
+      },
+      "port": 3000
+    }
+  ]
+}
